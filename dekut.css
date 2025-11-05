@@ -1,0 +1,58 @@
+.header {
+  background-color: green;
+  padding: 40px;
+}
+
+.left-section {
+  margin-left: 70px;
+}
+
+.right-section nav {
+  display: flex;
+  margin-left: 50%;
+}
+
+.nav {
+  gap: 22px;
+}
+
+.nav-item{
+    font-weight: bold;
+    color: ffD2D2;
+    font-size: 17px;
+}
+
+.nav-item:hover{
+    background-color: rgb(250, 238, 238);
+    color: ffD2D2;
+    font-weight: bold;
+    padding: 15px 10px 15px 10px;
+    border: 2px solid transparent;
+    
+}
+
+#nav-item{
+    color: rgb(18, 12, 180);
+
+}
+
+.top{
+    margin-top: 20px;
+}
+
+
+.first-display #whole{
+    background-color: green;
+
+}
+
+
+#first{
+    width: 10%;
+    border-radius: 10px;
+}
+
+#whole{
+    width: 20%;
+    border-radius: 10px;
+}
